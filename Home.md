@@ -1,5 +1,5 @@
 # Calculadora básica usando lenguaje Kotlin y la biblioteca mXparser
-La calculadora básica es una potente herramienta de cálculo matemático que, sabiendo matemáticas, permite realizar infinidad de tareas.
+La calculadora básica es una potente herramienta de cálculo matemático que, sabiendo matemáticas, permite realizar infinidad de tareas.<br>
 Funciones:
 * Suma
 * Resta
