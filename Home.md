@@ -4,9 +4,12 @@ La calculadora básica es una potente herramienta de cálculo matemático que, s
 ## Dia4Calc
 ![](https://github.com/rloaeza/Dia4Calc/raw/master/aux/demo.gif)
 
-## Bibliotecas necesarias:
-http://mathparser.org
+
 
 ## Ejemplo
 ![](https://github.com/rloaeza/Dia4Calc/raw/master/aux/demo.png)
 
+
+
+## Bibliotecas necesarias:
+http://mathparser.org
